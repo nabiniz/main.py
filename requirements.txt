@@ -1,0 +1,21 @@
+pygame>=2.5,<3
+
+# That's Not My Prof
+
+A Python/Pygame game. Run it on a computer with Python installed.
+
+## Requirements
+
+- Python 3.10 or newer
+- pygame
+
+## Run
+
+From this project folder, install the dependency and start the game:
+
+```bash
+python -m pip install -r requirements.txt
+python main.py
+```
+
+Keep the `assets` folder and the professor Python files beside `main.py`; the game needs them to run.
