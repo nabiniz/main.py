@@ -1,0 +1,237 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="1a2d3dad-472a-4c56-8b7a-ac317277df95" name="Changes" comment="Initial project upload">
+      <changelist_data name="nizam.nabihamir@gmail.com" email="" automatic="false" />
+      <change afterPath="$PROJECT_DIR$/.gitignore/.idea/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.gitignore/.idea/.name" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.gitignore/.idea/ThatsNotMyProf.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.gitignore/.idea/inspectionProfiles/profiles_settings.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.gitignore/.idea/modules.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/ThatsNotMyProf.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/assets/babela_pics/babela.bad.bad2open.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/assets/babela_pics/babela.bad.badclosed.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/assets/babela_pics/babela.bad.badopen.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/assets/babela_pics/babela.bad.goodclosed.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/assets/babela_pics/babela.bad.goodopen.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/assets/babela_pics/babela.good.bad2open.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/assets/babela_pics/babela.good.badclosed.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/assets/babela_pics/babela.good.badopen.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/assets/babela_pics/babela.good.goodclosed.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/assets/babela_pics/babela.good.goodopen.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/assets/babela_pics/desktop.ini" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/assets/desktop.ini" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/assets/goodbackground.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/assets/itti_pics/desktop.ini" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/assets/itti_pics/itti.bad.bad2open.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/assets/itti_pics/itti.bad.badclosed.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/assets/itti_pics/itti.bad.badopen.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/assets/itti_pics/itti.bad.goodclosed.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/assets/itti_pics/itti.bad.goodopen.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/assets/itti_pics/itti.good.bad2open.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/assets/itti_pics/itti.good.badclosed.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/assets/itti_pics/itti.good.badopen.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/assets/itti_pics/itti.good.goodclosed.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/assets/itti_pics/itti.good.goodopen.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/assets/milad_pics/desktop.ini" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/assets/milad_pics/milad.bad.bad2open.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/assets/milad_pics/milad.bad.badclosed.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/assets/milad_pics/milad.bad.badopen.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/assets/milad_pics/milad.bad.goodclosed.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/assets/milad_pics/milad.bad.goodopen.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/assets/milad_pics/milad.good.bad2open.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/assets/milad_pics/milad.good.badclosed.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/assets/milad_pics/milad.good.badopen.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/assets/milad_pics/milad.good.goodclosed.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/assets/milad_pics/milad.good.goodopen.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/assets/music/badcriminal.mp3" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/assets/music/game_theme.mp3.mp3" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/assets/music/goodcriminal.mp3" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/assets/titlescreen.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/assets/zim_pics/desktop.ini" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/assets/zim_pics/zim.bad.bad2open.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/assets/zim_pics/zim.bad.badclosed.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/assets/zim_pics/zim.bad.badopen.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/assets/zim_pics/zim.bad.goodclosed.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/assets/zim_pics/zim.bad.goodopen.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/assets/zim_pics/zim.good.bad2open.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/assets/zim_pics/zim.good.badclosed.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/assets/zim_pics/zim.good.badopen.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/assets/zim_pics/zim.good.goodclosed.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/assets/zim_pics/zim.good.goodopen.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/babela.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/itti.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/main.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/milad.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/zim.py" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="ExportToHTMLSettings">
+    <option name="OUTPUT_DIRECTORY" value="$PROJECT_DIR$/../ThatsNotMyProf\exportToHTML" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Python Script" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="PREVIOUS_COMMIT_AUTHORS">
+      <list>
+        <option value="nizam.nabihamir@gmail.com" />
+        <option value="nabihanizam" />
+      </list>
+    </option>
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+    <option name="SIGN_OFF_COMMIT" value="true" />
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 0,
+  &quot;fromUser&quot;: false
+}</component>
+  <component name="ProjectId" id="3MQsQNVq0oceAiQYbj76IJnHglx" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "Python.MILAD.executor": "Run",
+    "Python.babela.executor": "Run",
+    "Python.itti.executor": "Run",
+    "Python.main.executor": "Run",
+    "Python.zim.executor": "Run",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "codeWithMe.voiceChat.enabledByDefault": "false",
+    "git-widget-placeholder": "master",
+    "last_opened_file_path": "C:/Users/Nabih/PycharmProjects/ThatsNotMyProf",
+    "nodejs_package_manager_path": "npm",
+    "python.packages.toolwindow.project.migrated.to.right.top.v2": "true",
+    "settings.editor.selected.configurable": "project.propVCSSupport.CommitDialog"
+  }
+}]]></component>
+  <component name="RecentsManager">
+    <key name="CopyFile.RECENT_KEYS">
+      <recent name="C:\Users\Nabih\PycharmProjects\ThatsNotMyProf\Professors" />
+    </key>
+  </component>
+  <component name="RunManager" selected="Python.main">
+    <configuration name="MILAD" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
+      <module name="ThatsNotMyProf" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="PYTHONUNBUFFERED" value="1" />
+      </envs>
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$" />
+      <option name="IS_MODULE_SDK" value="true" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <option name="DEBUG_JUST_MY_CODE" value="false" />
+      <option name="RUN_TOOL" value="" />
+      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/MILAD.py" />
+      <option name="PARAMETERS" value="" />
+      <option name="SHOW_COMMAND_LINE" value="false" />
+      <option name="EMULATE_TERMINAL" value="false" />
+      <option name="MODULE_MODE" value="false" />
+      <option name="REDIRECT_INPUT" value="false" />
+      <option name="INPUT_FILE" value="" />
+      <method v="2" />
+    </configuration>
+    <configuration name="main" type="PythonConfigurationType" factoryName="Python" nameIsGenerated="true">
+      <module name="ThatsNotMyProf" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="PYTHONUNBUFFERED" value="1" />
+      </envs>
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$" />
+      <option name="IS_MODULE_SDK" value="true" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <option name="DEBUG_JUST_MY_CODE" value="false" />
+      <option name="RUN_TOOL" value="" />
+      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/main.py" />
+      <option name="PARAMETERS" value="" />
+      <option name="SHOW_COMMAND_LINE" value="false" />
+      <option name="EMULATE_TERMINAL" value="false" />
+      <option name="MODULE_MODE" value="false" />
+      <option name="REDIRECT_INPUT" value="false" />
+      <option name="INPUT_FILE" value="" />
+      <method v="2" />
+    </configuration>
+    <recent_temporary>
+      <list>
+        <item itemvalue="Python.MILAD" />
+      </list>
+    </recent_temporary>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-python-sdk-eff1e8def5f5-5bd6d13a2a75-com.jetbrains.pycharm.pro.sharedIndexes.bundled-PY-262.10315.174" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="1a2d3dad-472a-4c56-8b7a-ac317277df95" name="Changes" comment="" />
+      <created>1795294109469</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1795294109469</updated>
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="Vcs.Log.Tabs.Properties">
+    <option name="TAB_STATES">
+      <map>
+        <entry key="MAIN">
+          <value>
+            <State>
+              <option name="CUSTOM_BOOLEAN_PROPERTIES">
+                <map>
+                  <entry key="Show.Git.Branches" value="false" />
+                </map>
+              </option>
+            </State>
+          </value>
+        </entry>
+      </map>
+    </option>
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="Initial project upload" />
+    <option name="LAST_COMMIT_MESSAGE" value="Initial project upload" />
+  </component>
+  <component name="XDebuggerManager">
+    <breakpoint-manager>
+      <breakpoints>
+        <line-breakpoint enabled="true" suspend="THREAD" type="python-line">
+          <url>file://$PROJECT_DIR$/itti.py</url>
+          <line>359</line>
+          <option name="timeStamp" value="1" />
+        </line-breakpoint>
+      </breakpoints>
+    </breakpoint-manager>
+  </component>
+</project>
